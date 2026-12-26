@@ -18,7 +18,7 @@ Copy-Item -Recurse -Force -Path (Join-Path $source "*") -Destination $destinatio
 
 if ($StartAfterInstall) {
     $exe = if (Test-Path $rainmeterExe) { $rainmeterExe } else { $portableExe }
-    Start-Process $exe -ArgumentList "!ActivateConfig `"FutureOS\Dashboard.ini`"" 
+    Start-Process $exe -ArgumentList "!ActivateConfig `"FutureOS\Dashboard.ini`""
 }
 
 Write-Host "Future OS installed to $destination"
